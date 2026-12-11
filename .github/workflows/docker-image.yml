@@ -1,0 +1,31 @@
+name: Docker Image CI
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+
+  build:
+
+    runs-on: ubuntu-latest
+
+    steps:
+     # Step 1: Checkout the repository
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      # Step 2: Log in to Docker Hub
+      - name: Log in to Docker Hub
+        run: echo vitalikkravez11 | docker login -u vitalikkravez1@gmail.com --password-stdin
+
+      - name: Set image name variable
+        run: echo "IMAGE_NAME=vitalikkrav/readvia-front:$(echo '${{ github.ref_name }}' | tr '/' '-')" >> $GITHUB_ENV
+        
+      # Step 3: Build the Docker image
+      - name: Build the Docker image
+        run: docker build . --file Dockerfile --tag $IMAGE_NAME
+
+      # Step 4: Push the Docker image to Docker Hub
+      - name: Push the Docker image
+        run: docker push $IMAGE_NAME
