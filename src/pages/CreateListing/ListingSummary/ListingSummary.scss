@@ -1,0 +1,201 @@
+.listing-summary {
+  min-height: 433px;
+  margin-top: 24px;
+  padding: 31px;
+  border: 1px solid #000;
+  border-radius: 10px;
+
+  h2 {
+    display: flex;
+    align-items: center;
+    min-height: 36px;
+    margin: 0 0 20px;
+    font-family: 'Philosopher', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  &__row,
+  &__product,
+  &__total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    font-size: 20px;
+    line-height: 24px;
+  }
+
+  &__product {
+    padding-bottom: 24px;
+    border-bottom: 1px dashed #000;
+  }
+
+  &__commission {
+    padding: 24px 0;
+    border-bottom: 1px dashed #000;
+
+    p {
+      margin: 12px 0 0;
+      font-size: 16px;
+      line-height: 19px;
+    }
+  }
+
+  &__label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  &__icon {
+    display: grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    border: 2px solid currentColor;
+    border-radius: 50%;
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  &__note {
+    margin: 0;
+    padding: 32px 0;
+    border-bottom: 1px solid #000;
+    font-size: 16px;
+    line-height: 19px;
+    text-align: justify;
+  }
+
+  &__total {
+    margin-top: 32px;
+    font-weight: 700;
+  }
+}
+
+@media (max-width: 650px) {
+    .listing-summary {
+        width: 100%;
+        min-width: 0;
+        min-height: 0;
+        margin-top: 24px;
+        padding: 16px;
+        box-sizing: border-box;
+
+        h2 {
+            justify-content: center;
+            min-height: 0;
+            margin-bottom: 20px;
+            font-size: 18px;
+            line-height: 24px;
+            text-align: center;
+        }
+
+        &__row,
+        &__product,
+        &__total {
+            align-items: flex-start;
+            gap: 12px;
+            font-size: 12px;
+            line-height: 18px;
+
+            > span:last-child {
+                flex-shrink: 0;
+                white-space: nowrap;
+            }
+        }
+
+        &__product {
+            padding-bottom: 16px;
+        }
+
+        &__commission {
+            padding: 16px 0;
+
+            p {
+                margin-top: 8px;
+                font-size: 10px;
+                line-height: 14px;
+            }
+        }
+
+        &__label {
+            gap: 8px;
+        }
+
+        &__icon {
+            flex-shrink: 0;
+            width: 16px;
+            height: 16px;
+            border-width: 1px;
+            font-size: 11px;
+            box-sizing: border-box;
+        }
+
+        &__note {
+            padding: 16px 0;
+            font-size: 12px;
+            line-height: 16px;
+        }
+
+        &__total {
+            margin-top: 16px;
+        }
+    }
+}
+
+@media (min-width: 651px) and (max-width: 1024px) {
+    .listing-summary {
+        min-height: 0;
+        padding: 24px;
+
+        h2 {
+            min-height: 0;
+            margin-bottom: 20px;
+            font-size: 24px;
+            line-height: 1.3;
+        }
+
+        &__row,
+        &__product,
+        &__total {
+            font-size: 16px;
+            line-height: 1.5;
+
+            > span:last-child {
+                flex-shrink: 0;
+                white-space: nowrap;
+            }
+        }
+
+        &__product {
+            padding-bottom: 16px;
+        }
+
+        &__commission {
+            padding: 16px 0;
+
+            p {
+                font-size: 14px;
+                line-height: 1.5;
+            }
+        }
+
+        &__icon {
+            flex-shrink: 0;
+        }
+
+        &__note {
+            padding: 20px 0;
+            font-size: 14px;
+            line-height: 1.5;
+            text-align: left;
+        }
+
+        &__total {
+            margin-top: 20px;
+        }
+    }
+}

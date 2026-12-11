@@ -1,0 +1,131 @@
+.profile-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+
+    width: 100%;
+    min-height: 60px;
+    padding: 0 30px;
+
+    background: #3b2b25;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.profile-nav-item--disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    user-select: none;
+    pointer-events: none;
+}
+
+.profile-nav-item {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 10px 0;
+
+    color: #fff;
+    background: transparent;
+    border: none;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 400;
+    text-decoration: none;
+    white-space: nowrap;
+    cursor: pointer;
+
+    transition: opacity 0.2s ease;
+
+    &:hover {
+        opacity: 0.7;
+    }
+
+    &.active {
+        color: #fff;
+        font-weight: 400;
+        background: transparent;
+        box-shadow: none;
+
+        &::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 24px;
+            height: 2px;
+            border-radius: 2px;
+            background-color: #fcc666;
+            transform: translateX(-50%);
+        }
+    }
+}
+
+.profile-logout {
+    padding: 10px 0;
+}
+
+@media (max-width: 1100px) {
+    .profile-navigation {
+        justify-content: flex-start;
+        gap: 30px;
+        padding: 0 20px;
+
+        overflow-x: auto;
+        scrollbar-width: thin;
+    }
+
+    .profile-nav-item {
+        flex-shrink: 0;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 650px) {
+    .profile-navigation {
+        min-height: 55px;
+        gap: 22px;
+        padding: 0 15px;
+    }
+
+    .profile-nav-item {
+        font-size: 12px;
+        gap: 7px;
+    }
+}
+
+.profile-nav-icon {
+    display: block;
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+.profile-nav-item:focus-visible {
+    outline: 2px solid #fcc666;
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+@media (max-width: 650px) {
+    .profile-nav-icon {
+        width: 16px;
+        height: 16px;
+    }
+}
+
+@media (max-width: 1100px) {
+    .profile-navigation {
+        scrollbar-width: none;
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+    }
+}

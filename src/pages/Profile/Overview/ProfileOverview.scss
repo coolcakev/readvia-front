@@ -1,0 +1,228 @@
+.profile-overview {
+    width: 100%;
+    min-width: 0;
+
+    &__info {
+        display: flex;
+        align-items: flex-start;
+        gap: 40px;
+        width: 100%;
+        min-height: 165px;
+        box-sizing: border-box;
+    }
+
+    &__avatar {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        width: 90px;
+        height: 90px;
+        padding: 5px;
+        border: 2px solid #3b2b25;
+        border-radius: 50%;
+        box-sizing: border-box;
+
+        img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+    }
+
+    &__details {
+        min-width: 180px;
+
+        h2 {
+            margin: 0 0 18px;
+            font-size: 16px;
+            font-weight: 600;
+            color: #171717;
+        }
+
+        p {
+            margin: 0 0 14px;
+            font-size: 13px;
+            line-height: 1.5;
+            color: #222;
+
+            span {
+                font-weight: 400;
+            }
+        }
+    }
+
+    &__statistics {
+        padding-top: 3px;
+
+        p {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin: 0 0 16px;
+            font-size: 13px;
+            line-height: 1.5;
+            color: #222;
+            white-space: nowrap;
+        }
+    }
+
+    &__books {
+        img {
+            display: block;
+            flex-shrink: 0;
+            width: 24px;
+            height: 24px;
+            object-fit: contain;
+        }
+    }
+
+    &__edit {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-shrink: 0;
+        width: 185px;
+        height: 42px;
+        margin-left: auto;
+        padding: 4px 4px 4px 18px;
+        background: #3b2b25;
+        border-radius: 50px;
+        box-sizing: border-box;
+        color: #fff;
+        font-size: 12px;
+        text-decoration: none;
+
+        &:focus-visible {
+            outline: 2px solid #3b2b25;
+            outline-offset: 4px;
+        }
+    }
+
+    &__edit-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        background: #fff;
+        color: #3b2b25;
+
+        svg {
+            transition: transform 0.2s ease;
+        }
+    }
+
+    &__banner {
+        width: 100%;
+        margin-top: 15px;
+    }
+}
+
+@media (hover: hover) {
+    .profile-overview__edit:hover .profile-overview__edit-icon svg {
+        transform: translate(2px, -2px);
+    }
+}
+
+@media (max-width: 1100px) {
+    .profile-overview {
+        &__info {
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        &__banner {
+            margin-top: 30px;
+        }
+    }
+}
+
+@media (max-width: 650px) {
+    .profile-overview {
+        &__info {
+            display: grid;
+            grid-template-columns: 56px minmax(0, 1fr);
+            align-items: center;
+            gap: 20px 16px;
+            min-height: 0;
+        }
+
+        &__avatar {
+            order: 0;
+            width: 56px;
+            height: 56px;
+            padding: 3px;
+        }
+
+        &__details,
+        &__statistics {
+            display: contents;
+            min-width: 0;
+        }
+
+        &__details h2 {
+            order: 1;
+            margin: 0;
+            font-size: 14px;
+        }
+
+        &__details p,
+        &__statistics p {
+            grid-column: 1 / -1;
+            margin: 0;
+            font-size: 14px;
+            line-height: 1.5;
+            white-space: normal;
+            overflow-wrap: anywhere;
+        }
+
+        &__details p:first-of-type {
+            order: 2;
+        }
+
+        &__statistics p:last-of-type {
+            order: 3;
+        }
+
+        &__details p:last-of-type {
+            order: 4;
+        }
+
+        &__books {
+            order: 5;
+
+            img {
+                width: 20px;
+                height: 20px;
+            }
+        }
+
+        &__edit {
+            grid-column: 1 / -1;
+            order: 6;
+            justify-content: center;
+            width: 100%;
+            height: 36px;
+            margin: 0;
+            padding: 0 16px;
+        }
+
+        &__edit-icon {
+            display: none;
+        }
+
+        &__banner {
+            margin-top: 40px;
+        }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .profile-overview__edit-icon svg {
+        transition: none;
+    }
+}

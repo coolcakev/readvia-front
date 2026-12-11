@@ -1,0 +1,70 @@
+.book-gallery {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1112 / 694;
+  overflow: hidden;
+  border-radius: 10px;
+  background-color: #e9e7e7;
+
+  &__image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__arrow {
+    position: absolute;
+    top: 50%;
+    display: grid;
+    place-items: center;
+    width: 50px;
+    height: 50px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background-color: #f3f3f3;
+    color: #000;
+    transform: translateY(-50%);
+    cursor: pointer;
+
+    &--previous {
+      left: 56px;
+    }
+
+    &--next {
+      right: 56px;
+    }
+
+    &:focus-visible {
+      outline: 2px solid #3b2b24;
+      outline-offset: 4px;
+    }
+  }
+
+  &--empty {
+    display: grid;
+    place-items: center;
+    color: #666;
+  }
+}
+
+@media (min-width: 651px) and (max-width: 1200px) {
+    .book-gallery {
+        max-width: 640px;
+        margin-inline: auto;
+    }
+
+    .book-gallery__arrow {
+        width: 40px;
+        height: 40px;
+
+        &--previous {
+            left: 20px;
+        }
+
+        &--next {
+            right: 20px;
+        }
+    }
+}

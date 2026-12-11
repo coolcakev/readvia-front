@@ -1,0 +1,221 @@
+.shop-top {
+  position: relative;
+  height: calc(632px - var(--header-height));
+  overflow: hidden;
+  background-color: #3b2b23;
+}
+
+.shop-content {
+  padding: 120px 6.25% 0;
+}
+
+@media (min-width: 1200px) and (max-width: 1600px) {
+  .shop-top {
+    height: calc(505.6px - var(--header-height));
+  }
+
+  .shop-content {
+    padding-top: 96px;
+  }
+}
+
+.shop-search-position {
+  position: absolute;
+  top: calc(544px - var(--header-height));
+  left: 6.25%;
+  right: 6.25%;
+  z-index: 1;
+}
+
+@media (min-width: 1200px) and (max-width: 1600px) {
+  .shop-search-position {
+    top: calc(435.2px - var(--header-height));
+  }
+}
+
+.shop-content > .support-banner {
+  margin-top: 120px;
+}
+
+@media (min-width: 1200px) and (max-width: 1600px) {
+  .shop-content > .support-banner {
+    margin-top: 96px;
+  }
+}
+
+.shop-content > .support-banner + .book-section {
+  margin-top: 120px;
+}
+
+@media (min-width: 1200px) and (max-width: 1600px) {
+  .shop-content > .support-banner + .book-section {
+    margin-top: 96px;
+  }
+}
+
+.shop-content > .shop-filters + .book-section {
+  margin-top: 56px;
+}
+
+@media (min-width: 1200px) and (max-width: 1600px) {
+  .shop-content > .shop-filters + .book-section {
+    margin-top: 44.8px;
+  }
+}
+
+@media (max-width: 767px) {
+  .shop-page {
+    .shop-hero {
+      display: none;
+    }
+
+    .shop-top {
+      height: auto;
+      padding: 8px 16px 24px;
+      overflow: visible;
+    }
+
+    .shop-search-position {
+      position: static;
+      width: 100%;
+    }
+
+    .shop-content {
+      padding: 40px 16px 0;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+    .shop-page {
+        .shop-filters + .book-section {
+            margin-top: 24px;
+        }
+    }
+}
+
+.shop-content > .book-section + .book-section {
+    margin-top: 56px;
+}
+
+@media (max-width: 767px) {
+    .shop-content > .book-section + .book-section {
+        margin-top: 24px;
+    }
+}
+
+@media (max-width: 767px) {
+    .shop-content > .support-banner {
+        margin-top: 24px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+    .shop-page {
+        .shop-content {
+            padding: 48px 24px 0;
+        }
+
+        .shop-content > .shop-filters + .book-section {
+            margin-top: 32px;
+        }
+
+        .shop-content > .book-section + .book-section {
+            margin-top: 40px;
+        }
+
+        .shop-content > .support-banner {
+            margin-top: 48px;
+        }
+    }
+}
+
+@media (min-width: 1200px) {
+    :is(.shop-page, .book-details-page) .search-bar--compact {
+        gap: 24px;
+
+        .search-bar__location,
+        .search-bar__add,
+        .search-bar__search {
+            height: 56px;
+        }
+
+        .search-bar__location {
+            flex: 0 0 19.17%;
+            min-width: 0;
+            padding: 0 16px;
+            gap: 12px;
+            font-size: 16px;
+
+            img {
+                width: 24px;
+                height: 24px;
+            }
+        }
+
+        .search-bar__add {
+            flex: 0 0 20.42%;
+            min-width: 0;
+            padding: 0 16px;
+            font-size: 16px;
+        }
+
+        .search-bar__search {
+            flex: 1 1 0;
+            min-width: 0;
+            padding: 6px 6px 6px 24px;
+            gap: 16px;
+
+            input {
+                font-size: 16px;
+            }
+        }
+
+        .search-bar__icon {
+            width: 24px;
+            height: 24px;
+        }
+
+        .search-bar__catalog {
+            height: 44px;
+            min-width: 0;
+            width: 24%;
+            padding: 0 12px;
+            font-size: 16px;
+
+            img {
+                width: 16px;
+                height: 16px;
+            }
+        }
+    }
+}
+
+@media (min-width: 1200px) and (max-width: 1600px) {
+    :is(.shop-page, .book-details-page) .search-bar--compact {
+        gap: 19.2px;
+
+        .search-bar__location,
+        .search-bar__add,
+        .search-bar__search {
+            height: 44.8px;
+        }
+
+        .search-bar__location,
+        .search-bar__add,
+        .search-bar__catalog,
+        .search-bar__search input {
+            font-size: 12.8px;
+        }
+
+        .search-bar__catalog {
+            height: 35.2px;
+        }
+
+        .search-bar__location img,
+        .search-bar__icon {
+            width: 19.2px;
+            height: 19.2px;
+        }
+    }
+}

@@ -1,0 +1,162 @@
+.shop-hero {
+  color: white;
+}
+
+.shop-character {
+  position: absolute;
+  top: calc(202px - var(--header-height));
+  left: -15px;
+  width: 594px;
+  height: 439.45px;
+  object-fit: contain;
+}
+
+.shop-hero-text {
+  position: absolute;
+  top: calc(289px - var(--header-height));
+  left: 50%;
+  width: 873px;
+  max-width: calc(100% - 48px);
+  text-align: center;
+  transform: translateX(-50%);
+}
+
+.shop-hero-text h1 {
+  margin: 0 0 24px;
+  font-family: 'Philosopher', sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.shop-hero-text p {
+  margin: 0;
+  font-family: 'Philosopher', sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+@media (min-width: 1200px) and (max-width: 1600px) {
+    .shop-character {
+        top: calc(161.6px - var(--header-height));
+        left: -12px;
+        width: 475.2px;
+        height: 351.56px;
+    }
+
+    .shop-hero-text {
+        top: calc(231.2px - var(--header-height));
+        right: 6.25%;
+        left: 34%;
+
+        width: auto;
+        max-width: none;
+        transform: none;
+    }
+
+    .shop-hero-text h1 {
+        margin-bottom: 19.2px;
+        font-size: clamp(28px, 2.4vw, 38.4px);
+        line-height: 1.2;
+    }
+
+    .shop-hero-text p {
+        font-size: clamp(16px, 1.2vw, 19.2px);
+        line-height: 1.5;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+    .shop-page,
+    .book-details-page {
+        .shop-top {
+            position: relative;
+            height: 340px;
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .shop-hero {
+            display: block;
+        }
+
+        .shop-character {
+            top: auto;
+            bottom: -6px;
+            left: 0;
+
+            width: clamp(300px, 35vw, 400px);
+            height: auto;
+            z-index: 0;
+        }
+
+        .shop-hero-text {
+            top: 44px;
+            right: 24px;
+            left: 38%;
+
+            width: auto;
+            max-width: none;
+            transform: none;
+
+            h1 {
+                margin-bottom: 16px;
+                font-size: clamp(28px, 3vw, 36px);
+                line-height: 1.2;
+            }
+
+            p {
+                font-size: clamp(16px, 1.7vw, 20px);
+                line-height: 1.5;
+            }
+        }
+
+        .shop-search-position,
+        .book-details-search {
+            position: absolute;
+            top: auto;
+            right: 24px;
+            bottom: 24px;
+            left: 24px;
+
+            width: auto;
+            margin: 0;
+            transform: none;
+            z-index: 1;
+        }
+
+        .search-bar--compact {
+            display: flex;
+            flex-wrap: nowrap;
+            gap: 12px;
+
+            .search-bar__location,
+            .search-bar__add {
+                flex: 0 0 auto;
+                order: 0;
+                width: auto;
+                min-width: 0;
+                height: 40px;
+                padding: 0 14px;
+                font-size: 12px;
+            }
+
+            .search-bar__search {
+                flex: 1 1 0;
+                order: 0;
+                width: auto;
+                min-width: 0;
+                height: 40px;
+                padding: 0 12px;
+
+                input {
+                    font-size: 12px;
+                }
+            }
+
+            .search-bar__catalog {
+                display: none;
+            }
+        }
+    }
+}

@@ -1,0 +1,151 @@
+.book-seller {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+    min-height: 120px;
+    margin-top: 32px;
+    padding: 32px;
+    border-radius: 10px;
+    background-color: #fff;
+    color: #000;
+    font-family: 'Inter', sans-serif;
+
+    &__avatar {
+        display: block;
+        flex-shrink: 0;
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    &__info {
+        min-width: 0;
+    }
+
+    &__top {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    &__name {
+        margin: 0;
+        font-size: 24px;
+        font-weight: 400;
+        line-height: 29px;
+        overflow-wrap: anywhere;
+    }
+
+    &__badge {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 120px;
+        padding: 3px 16px;
+        border-radius: 50px;
+        background-color: #fcc666;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 19px;
+    }
+
+    &__status {
+        margin: 4px 0 0;
+        color: #3e3e3e;
+        font-size: 16px;
+        line-height: 19px;
+    }
+}
+
+@media (max-width: 650px) {
+    .book-seller {
+        min-height: 88px;
+        margin-top: 24px;
+        padding: 16px;
+        border-radius: 5px;
+
+        &__avatar {
+            width: 56px;
+            height: 56px;
+        }
+
+        &__info {
+            flex: 1;
+        }
+
+        &__top {
+            gap: 8px 12px;
+        }
+
+        &__name {
+            font-size: 16px;
+            line-height: 20px;
+        }
+
+        &__badge {
+            min-width: 0;
+            padding: 2px 16px;
+            font-size: 12px;
+            line-height: 16px;
+        }
+
+        &__status {
+            margin-top: 8px;
+            font-size: 12px;
+            line-height: 16px;
+            overflow-wrap: anywhere;
+        }
+    }
+}
+
+@media (min-width: 651px) and (max-width: 1200px) {
+    .book-seller {
+        min-height: 0;
+        margin-top: 24px;
+        padding: 24px;
+
+        &__name {
+            font-size: 20px;
+            line-height: 1.4;
+        }
+
+        &__badge {
+            min-width: 0;
+            padding: 3px 16px;
+            font-size: 12px;
+            line-height: 18px;
+        }
+
+        &__status {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+    }
+}
+
+@media (min-width: 1201px) and (max-width: 1500px) {
+    .book-seller {
+        min-height: 0;
+        margin-top: 24px;
+        padding: 24px;
+
+        &__name {
+            font-size: 20px;
+            line-height: 1.4;
+        }
+
+        &__badge {
+            min-width: 0;
+            font-size: 12px;
+            line-height: 18px;
+        }
+
+        &__status {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+    }
+}

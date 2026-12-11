@@ -1,0 +1,99 @@
+
+.profile-orders {
+    width: 100%;
+    min-width: 0;
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 10px;
+        width: 100%;
+        min-width: 0;
+
+        .order-book-card {
+            width: 100%;
+            min-width: 0;
+            max-width: none;
+            padding: 10px;
+        }
+    }
+
+    &__loading {
+        text-align: center;
+        padding: 24px;
+        color: #777;
+    }
+
+    &__error {
+        padding: 16px 0;
+        color: #c0392b;
+
+        button {
+            margin-top: 10px;
+            cursor: pointer;
+        }
+    }
+
+    &__load-trigger {
+        height: 1px;
+    }
+
+    @media (max-width: 1100px) {
+        &__grid {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+    }
+
+    @media (max-width: 700px) {
+        &__grid {
+            grid-template-columns: 1fr;
+            gap: 24px;
+
+            .order-book-card {
+                display: grid;
+                grid-template-columns: 82px minmax(0, 1fr);
+                grid-template-rows: auto 1fr;
+                gap: 12px 24px;
+                min-height: 114px;
+                padding: 16px;
+                border-radius: 10px;
+            }
+
+            .order-book-card__image {
+                grid-column: 1;
+                grid-row: 1 / -1;
+                width: 82px;
+                height: 82px;
+            }
+
+            .order-book-card__number {
+                grid-column: 2;
+                margin: 0;
+                font-size: 14px;
+                line-height: 1.4;
+                overflow-wrap: anywhere;
+            }
+
+            .order-book-card__bottom {
+                grid-column: 2;
+                display: flex;
+                align-items: flex-end;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                gap: 8px;
+                min-width: 0;
+            }
+
+            .order-book-card__status {
+                min-width: 0;
+                padding: 4px 12px;
+                font-size: 11px;
+            }
+
+            .order-book-card__date {
+                font-size: 11px;
+                white-space: nowrap;
+            }
+        }
+    }
+}
